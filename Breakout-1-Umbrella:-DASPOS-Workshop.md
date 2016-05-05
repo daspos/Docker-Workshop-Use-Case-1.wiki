@@ -22,15 +22,13 @@ mechanism, which may be direct execution, a system container (<a href=http://ccl
 virtual machine (i.e., <a href="http://www.vmware.com/">VMware</a>), or submission to a cloud environment (i.e.,
 <a href="http://aws.amazon.com/ec2/">Amazon EC2</a>) or grid environment (i.e., <a href="http://research.cs.wisc.edu/htcondor/">HTCondor</a>). 
 </p>
-
-
 <p>
 Umbrella involves multiple sandboxing and virtualization techniques, however, the key idea of Umbrella is 
 to construct a sandbox for an application during runtime by <b>mounting</b> all the os, software, and data dependencies into a virtual root filesystem without copying them. The usage of mounting mechanism allows multiple sandboxes 
 share the same dependencies concurrently.
 </p>
-
-
+<p>Please use the following citation for Umbrella in a scientific publication: Haiyan Meng and Douglas Thain, Umbrella: A Portable Environment Creator for Reproducible Computing on Clusters, Clouds, and Grids, Workshop on Virtualization Technologies in Distributed Computing (VTDC) at HPDC, June, 2015. DOI: 10.1145/2755979.2755982
+</p>
 <p>
 <h2>More Info</h2>
 <dir>
