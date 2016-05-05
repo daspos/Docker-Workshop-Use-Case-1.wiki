@@ -1,6 +1,6 @@
 Welcome to the Breakout 1 Umbrella: DASPOS Workshop Container Strategies for Data & Software Preservation repository
 
-More information about Umbrella is available at the [Notre Dame Cooperative Computing Lab umbrella page](http://ccl.cse.nd.edu/software/umbrella)
+More information about Umbrella is available at the [Notre Dame Cooperative Computing Lab's Umbrella page](http://ccl.cse.nd.edu/software/umbrella)
 
 This github repository contains info, links, files for participating in the Umbrella Breakout sessions at the DASPOS Workshop [Container Strategies for Data & Software Preservation that Promote Open Science](https://daspos.crc.nd.edu/index.php/workshops/container-strategies-for-data-software-preservation-that-promote-open-science) held at Notre Dame University 5/19-20/2016 . 
 
